@@ -431,7 +431,7 @@ def seite(s):
       {leiste}
     </div>
   </div>
-</main>
+{'<section class="wrap" data-print-card="vorlagenfundus24"><h2>Was beim Umzug noch fehlt</h2><p>Behalten Sie Termine und Adressänderungen mit sieben ausfüllbaren Seiten im Blick. Die Umzugsmappe können Sie auch ausdrucken.</p><p><small>PDF bzw. ZIP · Einmaliger Downloadpreis inkl. USt. Nur mit österreichischer Rechnungsadresse.</small></p><p><a class="btn" href="https://www.adstern.com/druck.php?produkt=umzugsmappe&amp;lang=de">Umzugsmappe · 1,90 €</a></p><p><a class="btn" href="https://www.adstern.com/druck.php?produkt=teamplan&amp;lang=de">Urlaubsplan 2027 fürs Team · 6,90 €</a></p></section>' if s['url'] in ['/', '/wohnung-kuendigen/', '/kaution-zurueckfordern/'] else ''}</main>
 {fuss(s)}
 {''.join(scripts)}
 </body>
